@@ -3,7 +3,7 @@ main:
   - title: Mapping structural aging across human tis-sues reveals tissue-specific trajectories, coordinated deterioration, and genetic determinants (PathStAR). 2025.
     authors: <strong>Yadav A</strong>, Alvarez K, Yip KY, Ruppin E, Kumsta C, Sinha S* (*Corresponding authors)
     conference_short: Nature
-    conference: Nature
+    conference: Nature Aging
     pdf: https://www.biorxiv.org/content/10.1101/2025.09.29.679316v3.full.pdf
     code: https://github.com/Sinha-CompBio-Lab/PathStAR
     # bibtex: https://bib.yliu.me/MICCAI23.txt
@@ -14,12 +14,11 @@ main:
   - title: TLPath predicts telomere length in human tissues from histopathology images. 2025.
     authors: <strong>Yadav A</strong>, Alvarez K, Adeleye A, Wang YX, Sinha S* (*Corresponding authors)
     # conference_short: CVPR
-    conference: Forthcoming at Cell Reports Methods.
+    conference: Cell Reports Methods.
     pdf: https://www.biorxiv.org/content/10.1101/2025.03.04.641489v1.full.pdf
     code: https://github.com/Sinha-CompBio-Lab/TLPath
-    page: https://www.biorxiv.org/content/10.1101/2025.03.04.641489v1
+    page: https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00036-6
     # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Preprint
     # image: ./assets/img/teaser_example.png
 
   - title: PathQC Determining molecular and physical integrity of tissues from histo-pathological slides. 2025
